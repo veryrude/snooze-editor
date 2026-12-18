@@ -1,0 +1,137 @@
+/* Snooze Editor — Crimson & Obsidian Revamp */
+:root {
+  /* Pure obsidian surfaces */
+  --sg-night-950: #030305;
+  --sg-night-900: #050507;
+  --sg-night-850: #0c0d11;
+  --sg-night-800: #13151b;
+  --sg-night-750: #1a1c24;
+  --sg-night-700: #2a2d37;
+
+  /* Crisp silver-white text */
+  --sg-shell: #f4f4f6;
+  --sg-haze: #a1a5b0;
+  --sg-smoke: #6c707c;
+
+  /* Crimson / blood-red accents */
+  --sg-vice-magenta: #dc2626;
+  --sg-coral: #ef233c;
+  --sg-tangerine: #b91c1c;
+  --sg-sun-gold: #fca5a5;
+  --sg-flamingo: #ff4d5a;
+  --sg-sunset-ink: #ffffff;
+
+  --sg-sunset: linear-gradient(100deg, #991b1b 0%, #dc2626 52%, #ef233c 100%);
+  --sg-sunset-hi: linear-gradient(100deg, #b91c1c 0%, #ef233c 52%, #f87171 100%);
+  --sg-horizon: linear-gradient(90deg, transparent 0%, #991b1b 15%, #ef233c 50%, #dc2626 85%, transparent 100%);
+  --sg-sky-dusk: #050507;
+  --sg-sky-night: #050507;
+
+  --sg-bg: #050507;
+  --sg-surface-1: #0c0d11;
+  --sg-surface-2: #13151b;
+  --sg-surface-3: #1a1c24;
+  --sg-surface-sunken: #030305;
+
+  --sg-text-accent: #ff4d5a;
+  --sg-text-on-accent: #ffffff;
+  --sg-text-projected: #fca5a5;
+
+  --sg-line-1: rgba(255, 255, 255, 0.06);
+  --sg-line-2: rgba(255, 255, 255, 0.11);
+  --sg-line-control: rgba(255, 255, 255, 0.22);
+  --sg-focus: #ef233c;
+  --sg-accent-solid: #ef233c;
+  --sg-changed: #ef233c;
+
+  --sg-glow-sunset: 0 0 22px rgba(225, 29, 42, 0.35), 0 6px 18px rgba(0, 0, 0, 0.55);
+  --sg-scrim-mast: linear-gradient(180deg, rgba(5, 5, 7, 0.15) 0%, rgba(5, 5, 7, 0.65) 68%, #050507 100%),
+                   linear-gradient(90deg, #050507 0%, rgba(5, 5, 7, 0.85) 38%, rgba(5, 5, 7, 0.08) 100%);
+}
+
+html, body {
+  background-color: #050507 !important;
+  background-image: none !important;
+}
+
+/* Hero Masthead with IMG_0268.jpg */
+.mast {
+  min-height: 17.5rem;
+  background: #050507 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+.mast-art {
+  background: #000000 url('art/snooze-hero.jpg') right 22% / min(920px, 68vw) auto no-repeat;
+}
+.mast-art .mast-img {
+  display: none !important;
+}
+.mast::before {
+  background:
+    linear-gradient(180deg, rgba(5, 5, 7, 0.10) 0%, rgba(5, 5, 7, 0.60) 70%, #050507 100%),
+    linear-gradient(90deg, #050507 0%, rgba(5, 5, 7, 0.90) 36%, rgba(5, 5, 7, 0.0) 68%) !important;
+}
+
+/* Crimson brand wordmark + crisp subtitle */
+.brand img {
+  height: 54px;
+  filter: drop-shadow(0 1px 6px rgba(153, 27, 27, 0.20)) !important;
+}
+.brand-sub {
+  color: #b4b7c0 !important;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.95);
+}
+
+/* Sleek obsidian top-bar pills */
+.pill, .mast-pill {
+  background: rgba(12, 13, 17, 0.88) !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  color: #d4d6dc !important;
+  backdrop-filter: blur(8px);
+}
+.mast-pill:hover {
+  border-color: rgba(239, 35, 60, 0.45) !important;
+  background: rgba(20, 21, 27, 0.94) !important;
+}
+.mast-pill[aria-current="page"] {
+  border-color: #ef233c !important;
+  box-shadow: 0 0 0 1px rgba(239, 35, 60, 0.28), 0 0 14px rgba(225, 29, 42, 0.22) !important;
+}
+
+/* Step bar */
+.steps {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 0.35rem;
+}
+.step.current, .steps a.current, .steps button.current {
+  color: #ffffff !important;
+}
+.step.current::after, .steps .current::after {
+  background: #ef233c !important;
+}
+
+/* Primary crimson CTA buttons with subtle blood-red glow */
+.btn.primary {
+  background: linear-gradient(135deg, #b91c1c 0%, #dc2626 55%, #ef233c 100%) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 110, 120, 0.28) !important;
+  box-shadow: 0 0 12px rgba(185, 28, 28, 0.20), inset 0 1px 0 rgba(255, 255, 255, 0.12) !important;
+}
+.btn.primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #dc2626 0%, #ef233c 60%, #f87171 100%) !important;
+  box-shadow: 0 0 26px rgba(239, 35, 60, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.22) !important;
+}
+
+/* Cards & panels */
+.card, .panel, .pending, .modal, dialog {
+  background-color: #0c0d11;
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 720px) {
+  .mast { min-height: 13rem; }
+  .mast-art { background-position: center top; background-size: cover; }
+  .brand img { height: 42px; }
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.spec
+build_out/
+dist/
+build/
+data/
+.DS_Store
+Thumbs.db
+app_window_profile/

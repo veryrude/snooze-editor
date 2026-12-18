@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 100" width="380" height="100" role="img" aria-label="Snooze">
+  <defs>
+    <linearGradient id="snzRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="55%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </linearGradient>
+    <filter id="snzGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="0" stdDeviation="1.5" flood-color="#991b1b" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g filter="url(#snzGlow)">
+    <polygon points="40,18 46.8,37.8 67.6,38.2 51,50.8 57.1,70.8 40,58.8 22.9,70.8 29,50.8 12.4,38.2 33.2,37.8" fill="url(#snzRed)"/>
+  </g>
+  <text x="84" y="69" font-family="'Archivo SG', 'Impact', 'Arial Narrow', 'Segoe UI', sans-serif" font-weight="900" font-size="60" letter-spacing="3" fill="url(#snzRed)" filter="url(#snzGlow)">SNOOZE</text>
+</svg>
